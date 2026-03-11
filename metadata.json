@@ -1,0 +1,7 @@
+{
+  "name": "GlamAI",
+  "description": "AI-powered fashion styling assistant that provides personalized recommendations based on your skin tone and features.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
